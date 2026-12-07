@@ -20,7 +20,8 @@ export async function getProfile() {
       "linkedin": socialLinks.linkedin,
       "twitter": socialLinks.twitter,
       "facebook": socialLinks.facebook,
-      "instagram": socialLinks.instagram
+      "instagram": socialLinks.instagram,
+      "youtube": socialLinks.youtube
     }
   `);
 }

@@ -118,6 +118,7 @@ export const profile = defineType({
         defineField({ name: 'twitter', type: 'url', title: 'Twitter' }),
         defineField({ name: 'facebook', type: 'url', title: 'Facebook' }),
         defineField({ name: 'instagram', type: 'url', title: 'Instagram' }),
+        defineField({ name: 'youtube', type: 'url', title: 'YouTube' }),
       ],
     }),
   ],

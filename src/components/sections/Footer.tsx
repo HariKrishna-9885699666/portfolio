@@ -11,6 +11,7 @@ interface FooterProps {
     readonly github?: string | null;
     readonly linkedin?: string | null;
     readonly twitter?: string | null;
+    readonly youtube?: string | null;
     readonly resumeUrl?: string | null;
   } | null;
 }

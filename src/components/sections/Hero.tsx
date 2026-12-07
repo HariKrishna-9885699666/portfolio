@@ -10,6 +10,7 @@ interface HeroProps {
     readonly github?: string | null;
     readonly linkedin?: string | null;
     readonly twitter?: string | null;
+    readonly youtube?: string | null;
     readonly email?: string | null;
   } | null;
 }
@@ -45,6 +46,11 @@ export const Hero = ({ profile }: HeroProps) => {
                                     {profile?.twitter && (
                                         <a href={profile.twitter} target="_blank" rel="noopener noreferrer" className="mr-20" style={{ fontSize: '24px', color: '#1da1f2', marginRight: '20px' }} aria-label="Twitter">
                                             <i className="fab fa-twitter"></i>
+                                        </a>
+                                    )}
+                                    {(profile?.youtube || "https://www.youtube.com/@syntaxinfocus") && (
+                                        <a href={profile?.youtube || "https://www.youtube.com/@syntaxinfocus"} target="_blank" rel="noopener noreferrer" className="mr-20" style={{ fontSize: '24px', color: '#ff0000', marginRight: '20px' }} aria-label="YouTube">
+                                            <i className="fab fa-youtube"></i>
                                         </a>
                                     )}
                                     {profile?.email && (
